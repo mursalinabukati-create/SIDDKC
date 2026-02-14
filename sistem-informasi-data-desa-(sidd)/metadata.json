@@ -1,0 +1,7 @@
+{
+  "name": "Sistem Informasi Data Desa (SIDD)",
+  "description": "A comprehensive village data management system with Google Sheets integration and AI-powered insights for demographic analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
